@@ -1,15 +1,47 @@
 {
   "live": true,
-  "lastSynced": "2026-11-30T06:04:22.729Z",
-  "totalCollectedReviews": 7,
-  "label": "Live Google Reviews · Synced 30 Nov 2026",
+  "lastSynced": "2026-12-01T14:11:44.603Z",
+  "totalCollectedReviews": 11,
+  "label": "Live Google Reviews · Synced 1 Dec 2026",
   "rating": {
-    "value": 4.6,
-    "count": 237,
-    "asOf": "Google Maps · as of 30 Nov 2026",
+    "value": 4.7,
+    "count": 252,
+    "asOf": "Google Maps · as of 1 Dec 2026",
     "sourceUrl": "https://maps.app.goo.gl/fjKtucUykBCwF2vDA"
   },
   "reviews": [
+    {
+      "author": "Mahadev Rane",
+      "rating": 5,
+      "date": "2026-10-21",
+      "excerpt": "I had a great experience at this veterinary clinic. The doctor was professional, knowledgeable, and caring throughout my cat’s treatment. My cat underwent an endoscopy, and the doctor handled the procedure with great care and explained everything clearly. The clinic maintains a professional environment, and the staff are supportive and attentive. I really appreciate the doctor’s dedication, expertise, and commitment to animal health. Highly recommended for pet owners looking for quality veterinary care, advanced diagnostic procedures, and surgical services for their beloved pets.",
+      "source": "Google review via TrustedVets",
+      "sourceUrl": "https://trustedvets.in/clinic/suyash-pet-s-clinic-and-surgical-centre-veterinary-doctor-in-chembur/"
+    },
+    {
+      "author": "salma shaikh",
+      "rating": 5,
+      "date": "2026-10-17",
+      "excerpt": "Suyash Pet Clinic is the best clinic for pets. I have had a very good experience here and have always been satisfied with the care and treatment provided. The doctors are knowledgeable, caring, and genuinely concerned about the well-being of every pet.\nThe staff is very friendly, cooperative, and supportive. They handle pets with patience and compassion, making both the pets and their owners feel comfortable. The treatment is excellent, and the overall service is very professional.\nI truly appreciate Dr. Gaurav and his entire team for their dedication and kindness towards animals.I highly recommend Suyash Pet Clinic to every pet parent looking for trustworthy, caring, and quality veterinary care. 🐶🐱.",
+      "source": "Google review via TrustedVets",
+      "sourceUrl": "https://trustedvets.in/clinic/suyash-pet-s-clinic-and-surgical-centre-veterinary-doctor-in-chembur/"
+    },
+    {
+      "author": "Satish Dhasal",
+      "rating": 5,
+      "date": "2026-10-02",
+      "excerpt": "I cannot thank Dr. Suyash and the team at Pet Clinic enough for saving my cat Bacchu's life. He was suffering from severe jaundice, and their treatment and care were exceptional. The staff is excellent, compassionate, and truly professional. Bacchu has made a full recovery! Highly recommended.",
+      "source": "Google review via TrustedVets",
+      "sourceUrl": "https://trustedvets.in/clinic/suyash-pet-s-clinic-and-surgical-centre-veterinary-doctor-in-chembur/"
+    },
+    {
+      "author": "Salonee Dhasal",
+      "rating": 5,
+      "date": "2026-10-02",
+      "excerpt": "The clinic is providing the best service genuinely. There are far many hospitals in animals but the Dr.Gaurav is an exceptional vet ! He has helped my cat to get out from a very severe and serious health issue. Within a span of a week he made sure that my cat is out of that affected diseases. He has very well cured gingivitis of my cat . While it is a very dangerous disease and hardly curable. But Dr. Gaurav and his experience has saved my cat when his survival chances were actually affected. The staff deserves a separate appreciation from my side . They are very friendly and co operative. If you want your cat the best treatment Suyash pet clinic is the best place. Moreover, the charges are very reasonable. A very huge respect to our vet and his staff and a big thank you for always giving your best to cure my cat's health ❤️🙏🏻",
+      "source": "Google review via TrustedVets",
+      "sourceUrl": "https://trustedvets.in/clinic/suyash-pet-s-clinic-and-surgical-centre-veterinary-doctor-in-chembur/"
+    },
     {
       "author": "Priyanka Sharma",
       "rating": 5,
